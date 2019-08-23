@@ -1,3 +1,3 @@
-- Add __fuse-exfat__ in 
+- Add fuse-exfat" to _IMAGE_INSTALL_ section in _<petalinux project root>/project-spec/meta-plnx-generated/recipes-core/images/petalinux-user-image.bb_
 
-- Enable FUSE in Linux Kernel
+- Enable _FS_FUSE_ in Linux Kernel
