@@ -1,4 +1,4 @@
-- Add ``DISTRO_FEATURES_append = " fuse-exfat"`` to __petalinux/project-spec/meta-user/conf/petalinuxbsp.conf__
+- Add ``IMAGE_INSTALL_append = " fuse-exfat"`` to __petalinux/project-spec/meta-user/recipes-core/images/petalinux-image-full.bbappend__
 
 - Enable __fuse-exfat__ via ``petalinux-config -p ${PRJ} -c rootfs`` command
 
