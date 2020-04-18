@@ -1,6 +1,5 @@
-- Add __CONFIG_fuse-exfat__ to __\<petalinux project root\>/project-spec/meta-user/conf/user-rootfsconfig__
+- Add ``DISTRO_FEATURES_append = " fuse-exfat"`` to __petalinux/project-spec/meta-user/conf/petalinuxbsp.conf__
 
-
-- Add __fuse-exfat__ to __IMAGE_INSTALL__ section in __\<petalinux project root\>/project-spec/meta-plnx-generated/recipes-core/images/petalinux-user-image.bb__
+- Enable __fuse-exfat__ via ``petalinux-config -p ${PRJ} -c rootfs`` command
 
 - Enable __FS_FUSE__ option in Linux Kernel
